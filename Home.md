@@ -1,3 +1,3 @@
-File-Fragmentation Security Project
+PuzzleCrypt Security Project Wiki
 
 ![](https://i.imgur.com/GswsFhq.png)
